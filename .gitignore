@@ -1,0 +1,12 @@
+# dirty build artifacts
+build/
+dist/
+# dependency cache
+node_modules/
+pnpm-lock.yaml
+# system cruft
+.DS_Store
+*.log
+coverage/
+# project guidance
+AGENTS.md
