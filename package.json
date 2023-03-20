@@ -1,0 +1,17 @@
+{
+  "name": "solo-harbor-idea-loom",
+  "version": "0.1.0",
+  "description": "a late-night solo project idea generator for web2 and web3 explorations",
+  "main": "src/generator.js",
+  "type": "commonjs",
+  "bin": {
+    "loom": "bin/loom"
+  },
+  "scripts": {
+    "idea": "node bin/loom generate",
+    "lint": "node --check src/generator.js",
+    "test": "node scripts/idea-check.js"
+  },
+  "author": "luna-engine",
+  "license": "MIT"
+}
