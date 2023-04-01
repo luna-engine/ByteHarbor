@@ -1,0 +1,16 @@
+#!/usr/bin/env node
+const { generateIdea, describeIdea } = require('../src/generator');
+
+const args = process.argv.slice(2);
+const leanArg = args.find((token) => token === '--web3' || token === '--web2');
+const leaning = leanArg === '--web3' ? 'web3' : leanArg === '--web2' ? 'web2' : undefined;
+
+if (args.includes('generate') || args.length === 0) {
+  const idea = generateIdea({ leaning });
+  console.log(describeIdea(idea));
+} else if (args.includes('prompt')) {
+  const idea = generateIdea({ leaning });
+  console.log(`Prompt: ${idea.prompt}`);
+} else {
+  console.log('Usage: loom [generate|prompt] [--web2|--web3]');
+}
