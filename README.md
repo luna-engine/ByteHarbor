@@ -25,4 +25,8 @@ The project mirrors the personal workflow of picking a theme, sketching a scope,
 - `loom generate` prints a fresh idea with context, and `loom prompt` repeats the prompt so the next commit can be about something measurable.
 - `docs/usage.md` and `docs/roadmap.md` are the running notes from an actual solo session.
 
+## Quick Checks
+- `npm run test` runs `scripts/idea-check.js` to make sure the generator still returns every key the CLI expects.
+- `npm run lint` is just a sanity check that the generator file stays parseable with the default Node runtime.
+
 Ever-changing commit dates are intentional: each small win should feel like a separate late-night session, which is why the repo will have many short-lived commits reflecting that cadence.
